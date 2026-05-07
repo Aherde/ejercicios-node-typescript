@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Animal favorito</title>
+</head>
+<body>
+  <!-- Esta es la primera vista.
+       Aquí solicito el nombre del animal favorito del usuario. -->
+
+  <h1>Animal favorito</h1>
+
+  <p>Escribe el nombre de tu animal favorito:</p>
+
+  <form action="/animal" method="POST">
+    <input
+      type="text"
+      name="animalFavorito"
+      placeholder="Ejemplo: perro, gato, conejo"
+      required
+    >
+
+    <button type="submit">Enviar</button>
+  </form>
+</body>
+</html>
